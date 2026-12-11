@@ -1,0 +1,171 @@
+.nsbm-theme {
+	margin: 8px 0 16px;
+	color: #50575e;
+}
+
+.nsbm-picker {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.nsbm-block-select {
+	min-width: 320px;
+}
+
+/* Form (wider) | output (sticky). */
+.nsbm-layout {
+	display: grid;
+	grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+	gap: 24px;
+	align-items: start;
+	margin-top: 16px;
+}
+
+.nsbm-info code {
+	font-size: 13px;
+}
+
+.nsbm-warn {
+	color: #996800;
+}
+
+/* Sections */
+.nsbm-section {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	margin: 0 0 12px;
+	padding: 0 16px;
+}
+
+.nsbm-section > summary {
+	cursor: pointer;
+	font-weight: 600;
+	padding: 12px 0;
+}
+
+.nsbm-section[open] > summary {
+	border-bottom: 1px solid #f0f0f1;
+	margin-bottom: 12px;
+}
+
+/* Fields flow side by side inside a section. */
+.nsbm-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+	gap: 0 16px;
+}
+
+.nsbm-wide {
+	grid-column: 1 / -1;
+}
+
+.nsbm-field {
+	margin: 0 0 12px;
+	min-width: 0;
+}
+
+.nsbm-field label {
+	display: block;
+}
+
+.nsbm-label {
+	display: block;
+	font-family: Menlo, Consolas, monospace;
+	font-size: 12px;
+	margin-bottom: 4px;
+}
+
+.nsbm-field .description {
+	margin: 4px 0 0;
+	font-size: 12px;
+}
+
+.nsbm-grid select,
+.nsbm-grid input[type="text"],
+.nsbm-grid input[type="url"],
+.nsbm-grid input[type="number"],
+.nsbm-grid input[type="search"],
+.nsbm-grid .regular-text {
+	width: 100%;
+	max-width: 100%;
+}
+
+.nsbm-inline {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+}
+
+/* Titled rows: padding / margin / blockGap / border … */
+.nsbm-row {
+	margin: 0 0 4px;
+}
+
+.nsbm-row-title {
+	font-weight: 600;
+	font-size: 12px;
+	margin-bottom: 6px;
+}
+
+.nsbm-row-fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+	gap: 0 8px;
+}
+
+.nsbm-row-fields .nsbm-label {
+	font-size: 11px;
+	color: #50575e;
+}
+
+.nsbm-row-fields > .description {
+	grid-column: 1 / -1;
+}
+
+/* Layout keys under the type selector */
+.nsbm-sub {
+	border-left: 3px solid #f0f0f1;
+	padding-left: 12px;
+}
+
+/* Output */
+.nsbm-output {
+	position: sticky;
+	top: 46px;
+}
+
+.nsbm-out {
+	margin-bottom: 16px;
+}
+
+.nsbm-out-head {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	margin-bottom: 6px;
+}
+
+.nsbm-out textarea {
+	width: 100%;
+	font-family: Menlo, Consolas, monospace;
+	font-size: 12px;
+	background: #f6f7f7;
+}
+
+.nsbm-errors p {
+	color: #b32d2e;
+	margin: 4px 0;
+}
+
+@media (max-width: 1100px) {
+	.nsbm-layout {
+		grid-template-columns: 1fr;
+	}
+
+	.nsbm-output {
+		position: static;
+	}
+}
